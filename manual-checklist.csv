@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Open home page,Home page and navigation display,Not yet run,NOT RUN,Add your browser screenshot
+T02,Open Explore services,12 demo services display,Not yet run,NOT RUN,Add your browser screenshot
+T03,Search for cleaning,Cleaning services are filtered,Not yet run,NOT RUN,Add your browser screenshot
+T04,Filter by category,Matching category services display,Not yet run,NOT RUN,Add your browser screenshot
+T05,Choose a service and slot,Demo confirmation appears,Not yet run,NOT RUN,Add your browser screenshot
+T06,Open on mobile width,Layout reflows without horizontal scrolling,Not yet run,NOT RUN,Add your mobile screenshot
